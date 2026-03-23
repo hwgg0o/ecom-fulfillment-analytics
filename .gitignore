@@ -1,0 +1,30 @@
+# ── Datos generados por el pipeline ────────────────────────
+# Estos archivos se generan ejecutando python Main.py
+# No es necesario subirlos al repositorio
+data/
+output/
+
+# ── Entorno virtual ─────────────────────────────────────────
+.venv/
+env/
+venv/
+ENV/
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# ── IDEs ────────────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── Credenciales ────────────────────────────────────────────
+.env
+config.py
+
+# ── Sistema operativo ───────────────────────────────────────
+.DS_Store
+Thumbs.db
